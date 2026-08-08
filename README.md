@@ -1,7 +1,7 @@
 # Microdigm for VS Code
 
-The official VS Code theme for **Microdigm Digital Agency**, built directly from the
-Microdigm brand guidelines (`src/styles/global.css` as source of truth).
+The official VS Code theme for **Microdigm Digital Agency**, built from the
+Microdigm brand guidelines.
 
 Includes two variants:
 
@@ -38,16 +38,16 @@ surfaces. Adjust to taste.
 
 ## Palette reference
 
-| Token | Hex | Use |
+| Color | Hex | Use |
 |---|---|---|
-| `brand-400` (Lime green) | `#B8FF4D` | Buttons, badges, primary accent, dark-theme cursor/highlights |
-| `brand-300` | `#CBFF59` | Dark-mode links/accent text |
-| `brand-800` (Deep forest) | `#406513` | Light-mode links/accent text |
-| `brand-900` | `#253A0B` | Text on lime backgrounds (e.g. button labels) |
-| `ink-950` | `#050505` | Dark theme page background |
-| `ink-900` | `#0C0F0D` | Dark theme surface/sidebar background |
-| `white` | `#FFFFFF` | Light theme page background |
-| `surface` | `#F8FAFC` | Light theme surface/sidebar background |
+| Lime green | `#B8FF4D` | Buttons, badges, primary accent, dark-theme cursor/highlights |
+| Light lime | `#CBFF59` | Dark-mode links/accent text |
+| Deep forest green | `#406513` | Light-mode links/accent text |
+| Darkest green | `#253A0B` | Text on lime backgrounds (e.g. button labels) |
+| Near-black | `#050505` | Dark theme page background |
+| Dark surface | `#0C0F0D` | Dark theme surface/sidebar background |
+| White | `#FFFFFF` | Light theme page background |
+| Light surface | `#F8FAFC` | Light theme surface/sidebar background |
 
 Syntax highlighting extends the brand's lime/forest-green family with a small set of
 complementary hues (sky blue, amber, violet, soft red) for readability across keywords,
