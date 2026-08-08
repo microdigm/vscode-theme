@@ -1,7 +1,7 @@
 {
   "name": "microdigm-theme",
-  "displayName": "Microdigm",
-  "description": "Official VS Code theme for Microdigm Digital Agency — lime green accents on near-black, built from the Microdigm brand guidelines.",
+  "displayName": "Microdigm Theme",
+  "description": "Official VS Code theme for Microdigm, lime green accents on near-black, built from the Microdigm brand guidelines.",
   "version": "1.0.0",
   "publisher": "microdigm",
   "license": "MIT",
@@ -28,7 +28,7 @@
     "type": "git",
     "url": "https://github.com/microdigm/vscode-theme"
   },
-  "homepage": "https://microdigm.pk",
+  "homepage": "https://microdigm.com",
   "bugs": {
     "url": "https://github.com/microdigm/vscode-theme/issues"
   },
