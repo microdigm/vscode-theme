@@ -12,10 +12,19 @@ Includes two variants:
 
 ## Install
 
-1. Copy this folder into your VS Code extensions directory, or package it with `vsce package`
-   and install the generated `.vsix`.
-2. Open the Command Palette → **Preferences: Color Theme** → choose **Microdigm Dark** or
-   **Microdigm Light**.
+**From the VS Code Marketplace:**
+
+1. Open the Extensions panel in VS Code (`Ctrl+Shift+X` / `Cmd+Shift+X`) and search for **Microdigm Theme**, or install directly from the [Marketplace listing](https://marketplace.visualstudio.com/items?itemName=microdigm.microdigm-theme).
+2. Alternatively, run this from the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`) or a terminal:
+   ```
+   ext install microdigm.microdigm-theme
+   ```
+3. Open the Command Palette → **Preferences: Color Theme** → choose **Microdigm Dark** or **Microdigm Light**.
+
+**From a `.vsix` file** (if you received one directly rather than through the Marketplace):
+
+1. In VS Code, open the Extensions panel → **...** menu (top right) → **Install from VSIX...** → select the `.vsix` file.
+2. Open the Command Palette → **Preferences: Color Theme** → choose **Microdigm Dark** or **Microdigm Light**.
 
 ## Recommended companion settings
 
