@@ -1,7 +1,6 @@
-# Microdigm for VS Code
+# Microdigm Theme for VS Code
 
-The official VS Code theme for **Microdigm Digital Agency**, built from the
-Microdigm brand guidelines.
+The official VS Code theme for **Microdigm**, built from the Microdigm brand guidelines.
 
 Includes two variants:
 
